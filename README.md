@@ -10,11 +10,9 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 I'm currently working on **AI/ML projects**
 - 🌱 I'm currently learning **Elixir & deepening my ML knowledge**
-- 👯 I'm looking to collaborate on **open-source AI/ML projects**
-- 💬 Ask me about **Python, Machine Learning, Algorithms**
-- ⚡ Fun fact: **I love solving algorithmic problems — the harder, the better**
+- 👥 I'm looking to collaborate on **open-source AI/ML projects**
+- ⚡ Fun fact: **I love swimming**
 
 ---
 
@@ -25,18 +23,6 @@
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=for-the-badge&logo=elixir&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </p>
-
----
-
-<!-- ### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kakamah&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" height="180"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kakamah&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" height="180"/>
-
-</div> -->
 
 ---
 
